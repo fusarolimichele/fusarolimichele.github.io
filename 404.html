@@ -1,0 +1,37 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>DiAna has moved</title>
+
+  <script>
+    const oldPrefix = "/DiAna_package";
+    const path = window.location.pathname;
+
+    if (path === oldPrefix ||
+        path.startsWith(oldPrefix + "/")) {
+
+      const newPath = path.slice(oldPrefix.length);
+
+      window.location.replace(
+        "https://pvverse.github.io/DiAna" +
+        (newPath || "/") +
+        window.location.search +
+        window.location.hash
+      );
+    }
+  </script>
+
+</head>
+<body>
+  <h1>Page not found</h1>
+  <p>
+    Looking for DiAna?
+    Visit the
+    <a href="https://pvverse.github.io/DiAna/">
+      new DiAna website
+    </a>.
+  </p>
+</body>
+</html>
